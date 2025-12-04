@@ -1,0 +1,323 @@
+/*TODO EL CSS HA SIDO GENERADO CON IA Y DESPUES MODIFICADO SABIENDO COMO FUNCIONAN CIERTAS DECLARACIONES (LAS DECLARACIONES SOBRE EL POSICIONAMIENTO DE ELEMENTOS NO CONSIGO HACERLA FUNCIONAR) LO HE HECHO DE ESTA MANERA YA QUE NO ERA UN REQUISITO DE LA ACTIVIDAD Y QUERIA VER COMO ERA LA ESTRUCTURA A LA HORA DE COLOCAR LAS DECLARACIONES*/
+
+
+/*1. ESTILOS GLOBALES / REINICIO BÁSICO*/
+:root {
+    /* Definición de variables de color */
+    --color-principal: #34495e; /* Azul/Gris Oscuro */
+    --color-secundario: #f39c12; /* Naranja/Amarillo (para acentos) */
+    --color-fondo: #ecf0f1; /* Gris claro de fondo */
+    --color-texto: #2c3e50; /* Gris Oscuro para texto */
+    --color-blanco: #ffffff;
+}
+
+* {
+    box-sizing: border-box; /* Modelo de caja más predecible */
+
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto; /* Centra el contenido principal */
+}
+
+/*2. NAVEGACIÓN (HEADER)*/
+header {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 15px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Centra los elementos de navegación */
+    gap: 30px; /* Espacio entre los elementos de la lista */
+}
+
+nav ul li a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--color-secundario);
+}
+
+/*  3. SECCIONES GENERALES*/
+section {
+    padding: 40px 0;
+    border-bottom: 1px solid #bdc3c7;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+h1, h2, h3, h4 {
+    color: var(--color-texto);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: var(--color-principal);
+}
+
+/*4. SECCIÓN INICIO*/
+#inicio {
+    text-align: center;
+}
+
+#inicio p {
+    max-width: 800px;
+    margin: 20px auto;
+    font-size: 1.1em;
+}
+
+#inicio img {
+    width: 300px;
+    height: 300px;
+    border-radius: 10%; /* Foto de perfil circular */
+    object-fit: cover;
+    margin: 20px 0;
+    border: 5px solid var(--color-secundario);
+}
+
+blockquote {
+    font-style: italic;
+    margin: 30px auto;
+    padding: 15px;
+    max-width: 600px;
+    border-left: 5px solid var(--color-secundario);
+    background-color: #eaf1f4;
+}
+
+/* Variables de color de tu portafolio */
+:root {
+    --color-principal: #34495e; /* Gris Azulado Oscuro */
+    --color-secundario: #f39c12; /* Naranja Brillante de Acento */
+    --color-fondo: #ecf0f1; /* Gris Claro */
+}
+
+/* Estilo para el botón principal de acción */
+.boton-principal {
+    /* Apariencia */
+    background-color: var(--color-secundario); /* Color de fondo: Naranja */
+    color: white; /* Color de texto: Blanco */
+    border: none;
+    border-radius: 8px; /* Bordes redondeados */
+    cursor: pointer;
+    
+    /* Espaciado y tipografía */
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    
+    /* Transición para efectos suaves */
+    transition: all 0.3s ease;
+    
+    /* Sombra ligera para darle profundidad */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Efecto al pasar el ratón (Hover) */
+.boton-principal:hover {
+    background-color: var(--color-principal); /* Cambia a Gris Azulado */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px); /* Un ligero efecto 3D */
+}
+
+/*5. GALERÍA DE PROYECTOS*/
+.contenedor-articles {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap; /* Permite que los artículos se muevan a la línea siguiente en pantallas pequeñas */
+    margin-top: 30px;
+}
+
+article {
+    background-color: var(--color-blanco);
+    border: 1px solid #bdc3c7;
+    border-radius: 8px;
+    padding: 15px;
+    width: 30%; /* Tres columnas en pantallas grandes */
+    min-width: 300px; /* Tamaño mínimo para asegurar legibilidad */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+article:hover {
+    transform: translateY(-5px); /* Efecto de elevación al pasar el ratón  */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+article img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/*  6. SECCIÓN AUDIOVISUAL*/
+#proyecto-audiovisual {
+    text-align: center;
+    
+}
+
+#proyecto-audiovisual video {
+    width: 40%;
+    max-width: 800px;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* 7. REDES SOCIALES (INSTAGRAM)*/
+#redes-sociales {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#redes-sociales h4 {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    color: var(--color-principal);
+}
+
+/* Estilo para alinear las incrustaciones de Instagram */
+#redes-sociales > blockquote {
+/* Las incrustaciones de Instagram tienen un width predefinido que puede interferir con flexbox */
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+
+/*8. FOOTER*/
+
+footer {
+    background-color: var(--color-texto);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+footer a {
+    color: var(--color-secundario);
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/*9. MEDIA QUERIES (RESPONSIVE)*/
+
+@media (max-width: 768px) {
+    /* Ajustes para tabletas y móviles */
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul li a {
+        padding: 5px 0;
+        display: block;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    
+    .contenedor-articles {
+        flex-direction: column; /* Apila los proyectos en una columna */
+        align-items: center;
+    }
+
+    article {
+        width: 90%; /* Ocupa casi todo el ancho */
+        margin-bottom: 20px;
+    }
+
+    #proyecto-audiovisual video {
+        width: 95%;
+    }
+
+    #inicio h1 {
+        font-size: 2em;
+    }
+}
+/*10. SECCIÓN DE VIDEOS LADO A LADO*/
+
+.videos {
+    /* 1. Se usar Flexbox para colocar los videos uno al lado del otro */
+    display: flex;
+    justify-content: center; /* Se usa para centrar los videos horizontalmente */
+    align-items: flex-start; /* Alinea los elementos en la parte superior */
+    gap: 30px; /* Espacio entre los dos videos */
+    margin: 40px auto;
+    max-width: 1000px; /* Limita el ancho del contenedor */
+    padding: 0 10px;
+}
+
+.videos video {
+    /* 2. Estilos para cada elemento de video */
+    width: 45%; /* Cada video toma el 45% del ancho del contenedor .videos */
+    max-width: 500px; /* Asegura que no se hagan demasiado grandes */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* Borde sutil del color de acento */
+    border: 3px solid var(--color-principal); 
+}
+/*13. ESTILOS PARA INSTAGRAM EN FILA*/
+
+/* Contenedor Flexbox para alinear los 3 posts */
+.instagram-embed-container {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; /* Centra los 3 posts horizontalmente */
+    gap: 25px; /* Espacio entre cada post */
+    margin: 40px auto;
+    padding: 0 15px;
+    max-width: 1100px; /* Ancho máximo para que no se separen demasiado */
+}
+
+/* Estilo para cada bloque de cita (el post de Instagram) */
+.instagram-embed-container .instagram-media {
+    /* Ajustamos el ancho para que 3 posts quepan perfectamente. 
+       (100% / 3 posts) - espacio = aproximadamente 30% 
+    */
+    width: 300px !important; /* Ancho fijo para alineación limpia */
+    min-width: 280px !important;
+    max-width: 90% !important; /* Límite de ancho para no exceder el móvil */
+    margin: 0 !important; /* Importante para que Flexbox tome control */
+    
+    /* Añadiendo el estilo de la tarjeta que Instagram normalmente pone en línea */
+    background: #FFF; 
+    border: 0; 
+    border-radius: 3px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Sombra para darle profundidad */
+}

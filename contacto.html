@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="contacto.css">
+</head>
+
+<body>
+    <!-- Navegación principal -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="mi-porfolio.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Solicitud de desarrollo web</h1>
+
+        <hr>
+
+        <!-- Formulario principal-->
+
+        <form action="https://getform.io/f/bqoepjgb" method="post">
+
+            <label for="nombre">Nombre o empresa</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre o empresa">
+            <br>
+
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" required placeholder="nombre@dominio.com">
+            <br>
+
+            <label for="telefono">Teléfono o WhatsApp</label>
+            <input type="tel" id="telefono" name="telefono" inputmode="numeric" placeholder="+34 600 000 000">
+            <br>
+
+            <label for="pais">País o ciudad</label>
+            <input type="text" id="pais" name="pais" placeholder="Ej: España / Madrid">
+            <br>
+
+            <label for="web_actual">Sitio web actual (si tienes)</label>
+            <input type="url" id="web_actual" name="web_actual" placeholder="https://tusitio.com">
+
+            <hr>
+
+            <!-- Tipo de proyecto a realizar -->
+
+            <fieldset>
+                <legend>Tipo de proyecto</legend>
+                <label for="corporativo">Sitio web corporativo</label>
+                <input type="radio" id="corporativo" name="tipo_proyecto" value="corporativo">
+                <br>
+                <label for="tienda">Tienda online</label>
+                <input type="radio" id="tienda" name="tipo_proyecto" value="tienda">
+                <br>
+                <label for="landing">Landing page</label>
+                <input type="radio" id="landing" name="tipo_proyecto" value="landing">
+                <br>
+                <label for="webapp">Web app</label>
+                <input type="radio" id="webapp" name="tipo_proyecto" value="webapp">
+                <br>
+                <label for="mantenimiento">Mantenimiento/rediseño</label>
+                <input type="radio" id="mantenimiento" name="tipo_proyecto" value="mantenimiento">
+            </fieldset>
+
+            <hr>
+
+            <!-- Objetivos del proyecto a realizar -->
+
+            <fieldset>
+                <legend>Objetivos del proyecto</legend>
+                <label for="objetivo">Principal objetivo del sitio web</label>
+                <select name="objetivo" id="objetivo" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="ventas">Aumentar ventas</option>
+                    <option value="informar">Informar sobre la empresa</option>
+                    <option value="mostrar">Mostrar productos o servicios</option>
+                    <option value="reservas">Permitir reservas o citas</option>
+                    <option value="otro">Otro</option>
+                </select>
+                <br><br>
+
+                <label for="publico">Público objetivo</label>
+                <input type="text" id="publico" name="publico" placeholder="Ej: jóvenes, empresas, familias...">
+            </fieldset>
+
+            <hr>
+
+            <!-- Contenido y estructura del proyecto a realizar -->
+
+            <fieldset>
+                <legend>Contenido y estructura</legend>
+                <label for="paginas">Número aproximado de páginas</label>
+                <input type="number" id="paginas" name="paginas" min="1" max="50" placeholder="Ej: 5">
+                <br><br>
+
+                <p>¿Tienes los textos e imágenes preparados?</p>
+                <label for="contenido_todo">Sí</label>
+                <input type="radio" id="contenido_todo" name="contenido" value="todo">
+                <br>
+                <label for="contenido_parcial">Parcialmente</label>
+                <input type="radio" id="contenido_parcial" name="contenido" value="parcial">
+                <br>
+                <label for="contenido_no">No</label>
+                <input type="radio" id="contenido_no" name="contenido" value="no">
+                <br><br>
+
+                <strong>Integraciones deseadas</strong>
+                <br>
+                <label for="blog">Blog</label>
+                <input type="checkbox" id="blog" name="integraciones[]" value="blog">
+                <br>
+                <label for="redes">Redes sociales</label>
+                <input type="checkbox" id="redes" name="integraciones[]" value="redes">
+                <br>
+                <label for="formularios">Formularios</label>
+                <input type="checkbox" id="formularios" name="integraciones[]" value="formularios">
+                <br>
+                <label for="email">Email marketing / CRM</label>
+                <input type="checkbox" id="email" name="integraciones[]" value="email">
+                <br>
+            </fieldset>
+
+            <hr>
+
+            <!-- Diseño y estilo del proyecto a realizar -->
+
+            <fieldset>
+                <legend>Diseño y estilo</legend>
+                <label for="estilo">Estilo visual deseado</label>
+                <input type="text" id="estilo" name="estilo" placeholder="Ej: moderno, minimalista, elegante...">
+                <br>
+
+                <label for="color1">Paleta de colores</label>
+                <input type="color" id="color1" name="color1">
+                <label for="color2"></label>
+                <input type="color" id="color2" name="color2">
+                <label for="color3"></label>
+                <input type="color" id="color3" name="color3">
+                <br>
+
+                <label for="referencias">Ejemplos de sitios que te gusten:</label>
+                <br><br>
+                <textarea name="referencias" id="referencias" cols="30" rows="5"
+                    placeholder="Ej: https://ejemplo1.com, https://ejemplo2.com"></textarea>
+            </fieldset>
+
+            <hr>
+
+            <!-- Funcionalidades específicas del proyecto a realizar -->
+
+            <fieldset>
+                <legend>Funcionalidades específicas</legend>
+                <label for="contacto">Formulario de contacto</label>
+                <input type="checkbox" id="contacto" name="funcionalidades[]" value="contacto">
+                <br>
+                <label for="chat">Chat en vivo</label>
+                <input type="checkbox" id="chat" name="funcionalidades[]" value="chat">
+                <br>
+                <label for="login">Área de usuarios</label>
+                <input type="checkbox" id="login" name="funcionalidades[]" value="login">
+                <br>
+                <label for="pago">Pasarela de pago</label>
+                <input type="checkbox" id="pago" name="funcionalidades[]" value="pago">
+                <br>
+                <label for="multiidioma">Multidioma</label>
+                <input type="checkbox" id="multiidioma" name="funcionalidades[]" value="multiidioma">
+                <br>
+                <label for="reserva">Sistema de reservas</label>
+                <input type="checkbox" id="reserva" name="funcionalidades[]" value="reserva">
+            </fieldset>
+
+            <hr>
+
+            <!-- Datos de Hosting y dominio -->
+
+            <fieldset>
+                <legend>Hosting y dominio</legend>
+                <label for="hosting_si">Ya tengo dominio y hosting</label>
+                <input type="radio" id="hosting_si" name="hosting" value="si">
+                <br>
+                <label for="hosting_no">No, necesito asesoramiento</label>
+                <input type="radio" id="hosting_no" name="hosting" value="no">
+            </fieldset>
+
+            <hr>
+
+            <!-- Plazos y presupuesto para el proyecto -->
+
+            <fieldset>
+                <legend>Plazos y presupuesto</legend>
+                <label for="plazo">Fecha límite o ideal para el lanzamiento</label>
+                <input type="date" id="plazo" name="plazo">
+                <br>
+                <label for="presupuesto">Presupuesto estimado (€)</label>
+                <input type="number" id="presupuesto" name="presupuesto" min="0" step="100" placeholder="Ej: 1500">
+            </fieldset>
+
+            <hr>
+
+            <!-- Opciones de Mantenimiento y soporte -->
+
+            <fieldset>
+                <legend>Mantenimiento y soporte</legend>
+                <label for="mantenimiento_si">Sí, quiero mantenimiento mensual</label>
+                <input type="radio" id="mantenimiento_si" name="mantenimiento" value="si">
+                <br>
+                <label for="mantenimiento_no">No, solo el desarrollo inicial</label>
+                <input type="radio" id="mantenimiento_no" name="mantenimiento" value="no">
+            </fieldset>
+
+            <hr>
+
+            <!-- Opciones de Marketing y posicionamiento de la web -->
+
+            <fieldset>
+                <legend>Marketing y posicionamiento</legend>
+                <label for="seo">Posicionamiento SEO</label>
+                <input type="checkbox" id="seo" name="marketing[]" value="seo">
+                <br>
+                <label for="ads">Google Ads / Meta Ads</label>
+                <input type="checkbox" id="ads" name="marketing[]" value="ads">
+                <br>
+                <label for="emailmk">Email marketing</label>
+                <input type="checkbox" id="emailmk" name="marketing[]" value="email">
+            </fieldset>
+
+            <hr>
+
+            <!-- Comentarios adicionales sobre el proyecto -->
+
+            <fieldset>
+                <legend>Comentarios adicionales</legend>
+                <label for="comentarios">Cuéntame más sobre tu proyecto</label>
+                <br>
+                <textarea name="comentarios" id="comentarios" cols="40" rows="6"
+                    placeholder="Describe tus ideas, necesidades o referencias..."></textarea>
+            </fieldset>
+
+            <!-- Fuente de contacto -->
+
+            <label for="origen">¿Cómo nos conociste?</label>
+            <select name="origen" id="origen">
+                <option value="">Selecciona una opción</option>
+                <option value="google">Google</option>
+                <option value="redes">Redes sociales</option>
+                <option value="recomendacion">Recomendación</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            <hr>
+
+            <!-- Tratamiento de datos personales -->
+
+            <label for="privacidad"></label>
+            <input type="checkbox" id="privacidad" name="privacidad" required>
+            Acepto el tratamiento de mis datos conforme a la política de privacidad.
+
+            <br><br><br>
+
+            <button type="submit">Enviar Solicitud</button>
+        </form>
+
+    </main>
+    <footer>
+        <p>&copy; 2025 Mi Portafolio</p>
+        <p>Email: <a href="medaflojerainventarunemail@gmail.com">medaflojerainventarunemail@gmail.com</a></p>
+        <p>Teléfono: <a href="tel:+34123456789">+telefonosuperfalso</a></p>
+    </footer>
+</body>
+
+</html>

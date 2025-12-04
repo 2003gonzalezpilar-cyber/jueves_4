@@ -1,0 +1,122 @@
+/*TODO EL CSS HA SIDO GENERADO CON IA Y DESPUES MODIFICADO SABIENDO COMO FUNCIONAN CIERTAS DECLARACIONES (LAS DECLARACIONES SOBRE EL POSICIONAMIENTO DE ELEMENTOS NO CONSIGO HACERLA FUNCIONAR) LO HE HECHO DE ESTA MANERA YA QUE NO ERA UN REQUISITO DE LA ACTIVIDAD Y QUERIA VER COMO ERA LA ESTRUCTURA A LA HORA DE COLOCAR LAS DECLARACIONES*/
+
+/* 1. Variables y Estilos Base */
+:root {
+    --color-principal: #34495e; /* Azul/Gris Oscuro (Header, Títulos) */
+    --color-secundario: #f39c12; /* Naranja Brillante (Acento, Links) */
+    --color-fondo: #ecf0f1; /* Gris Claro */
+    --color-texto: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* 2. Estilos de Encabezado (Header y Navegación) */
+header {
+    background-color: var(--color-principal);
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--color-secundario);
+}
+
+/* 3. Estilos de Título Principal */
+h1 {
+    text-align: center;
+    color: var(--color-principal);
+    font-size: 2.5em;
+    padding: 20px 0 40px;
+    border-bottom: 2px solid var(--color-secundario);
+    margin-bottom: 40px;
+}
+
+/* 4. Estilos de la Sección Sobre Mí (Texto + Imagen) */
+section {
+    display: flex; /* Habilita Flexbox para alinear los dos <article> */
+    gap: 70px; /* Espacio entre el texto y la imagen */
+    align-items: flex-start; /* Alinea los elementos en la parte superior */
+}
+
+section article:first-child {
+    /* Contenedor del texto - ocupa más espacio */
+    flex: 2; 
+    max-width: 65%;
+}
+
+section article:last-child {
+    /* Contenedor de la imagen - ocupa menos espacio */
+    flex: 1; 
+    max-width: 20%;
+    text-align: right;
+}
+
+section p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+    text-align: justify;
+    font-size: 18px;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid var(--color-secundario); /* Borde de acento */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* 5. Estilos de Pie de Página (Footer) */
+footer {
+    background-color: var(--color-principal);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: var(--color-secundario);
+    text-decoration: none;
+}
+
+footer p {
+    margin: 5px 0;
+}
